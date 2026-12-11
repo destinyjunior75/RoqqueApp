@@ -1,5 +1,5 @@
 // url.js
-const BASE_URL = "https://real-rouqqu-server.vercel.app";
+const BASE_URL = "https://roqque-server-eight.vercel.app";
 
 export default BASE_URL;
 
